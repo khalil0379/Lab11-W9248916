@@ -1,0 +1,152 @@
+
+/* Main Container */
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+/* Main Heading */
+h1 {
+  text-align: center;
+  color: #1e293b;
+}
+
+h2 {
+  color: #1e40af;
+  margin-top: 35px;
+}
+
+h3 {
+  color: #334155;
+}
+
+/* Search and Category Filters */
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  background-color: white;
+  color: #222;
+  pointer-events: auto;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #2563eb;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  pointer-events: auto;
+  position: relative;
+  z-index: 1;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Product Table and Cart Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+}
+
+th,
+td {
+  padding: 13px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #1e40af;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Shopping Cart Section */
+.cart-section {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #f1f5f9;
+  border-radius: 10px;
+}
+
+.cart-section h2 {
+  margin-top: 0;
+}
+
+.cart-section h3 {
+  color: #1e293b;
+}
+
+/* Clear Cart Button */
+.cart-section > button {
+  background-color: #dc2626;
+}
+
+.cart-section > button:hover {
+  background-color: #b91c1c;
+}
+
+/* No Products Message */
+.no-products {
+  text-align: center;
+  color: #dc2626;
+  padding: 25px;
+}
+
+/* Error Message */
+.error {
+  color: #dc2626;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container {
+    padding: 12px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+}

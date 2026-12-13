@@ -1,0 +1,41 @@
+
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 1200
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "category": "Electronics",
+      "price": 2500
+    },
+    {
+      "id": 3,
+      "name": "Cotton T-Shirt",
+      "category": "Clothing",
+      "price": 1500
+    },
+    {
+      "id": 4,
+      "name": "Men's Wallet",
+      "category": "Accessories",
+      "price": 900
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 3000
+    },
+    {
+      "id": 6,
+      "name": "Winter Gloves",
+      "category": "Clothing",
+      "price": 800
+    }
+  ]
+}
